@@ -150,6 +150,8 @@ class FakeAutopilot:
                 ok = mavlink.MAV_RESULT_DENIED
             elif self.seq == 0:
                 self.seq = 1
+        elif msg.command == mavlink.MAV_CMD_SET_MESSAGE_INTERVAL:
+            pass        # everything is already sent at 20 Hz
         else:
             ok = mavlink.MAV_RESULT_UNSUPPORTED
         self.mav.mav.command_ack_send(msg.command, ok)
@@ -181,6 +183,10 @@ class FakeAutopilot:
         self.mav.mav.sys_status_send(0, 0, 0, 0, int(self.params["SIM_BATT_VOLTAGE"] * 1000),
                                      -1, -1, 0, 0, 0, 0, 0, 0)
         self.mav.mav.mission_current_send(self.seq)
+        # 3D fix and a valid clock, which the Module 2 payload logger waits for
+        self.mav.mav.gps_raw_int_send(ms * 1000, 3, int(self.lat * 1e7), int(self.lon * 1e7),
+                                      int(self.alt * 1000), 80, 120, int(self.vel * 100), 0, 14)
+        self.mav.mav.system_time_send(int(time.time() * 1e6), ms)
         rc = [1500] * 18
         rc[7] = self.rc8
         if self.params["SIM_RC_FAIL"]:

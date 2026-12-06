@@ -134,6 +134,21 @@ class Link:
                                    mavlink.MAV_MODE_FLAG_CUSTOM_MODE_ENABLED, num)
         return result == mavlink.MAV_RESULT_ACCEPTED
 
+    def send_set_mode(self, name: str) -> None:
+        """Send the mode request and return at once. The caller watches
+        state.mode to see whether it took effect."""
+        self.mav.mav.command_long_send(self.target_system, self.target_component,
+                                       mavlink.MAV_CMD_DO_SET_MODE, 0,
+                                       mavlink.MAV_MODE_FLAG_CUSTOM_MODE_ENABLED,
+                                       COPTER_MODES[name], 0, 0, 0, 0, 0)
+
+    def request_message(self, message_id: int, hz: float) -> None:
+        """Ask the autopilot to send one message type at a set rate on this link
+        (MAV_CMD_SET_MESSAGE_INTERVAL, interval in microseconds)."""
+        self.mav.mav.command_long_send(self.target_system, self.target_component,
+                                       mavlink.MAV_CMD_SET_MESSAGE_INTERVAL, 0,
+                                       message_id, 1e6 / hz, 0, 0, 0, 0, 0)
+
     def arm(self) -> bool:
         return self.command_long(mavlink.MAV_CMD_COMPONENT_ARM_DISARM, 1) == mavlink.MAV_RESULT_ACCEPTED
 

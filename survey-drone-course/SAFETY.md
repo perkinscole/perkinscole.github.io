@@ -15,14 +15,16 @@ Every lesson that involves power or flight starts with this. Say each line aloud
 
 **Flight check (any session where the aircraft leaves the ground)**
 
-1. Certificate, registration and site permission are in the bag. Remote ID is broadcasting.
-2. Airspace is checked today in an FAA-approved app, and the result is noted in the flight log.
-3. Wind is 8 m/s or less. No rain or snow is falling.
-4. The behavior to be flown has already run in the simulator.
-5. Failsafes are set and were tested on the ground: lost radio link, low battery, geofence.
-6. People are behind you and at least 10 m from the aircraft. No one is under the flight path.
-7. Wildlife limits in MISSION.md are met. If an animal reacts, land and leave.
-8. You have said aloud what you will do if it flies away, drops, or loses link.
+1. Certificate, registration and site permission are in the bag. The registration number is marked on the outside of the aircraft. Remote ID is broadcasting.
+2. You are fit to fly: rested, not ill, no alcohol or impairing medicine.
+3. The aircraft has passed its preflight inspection checklist today.
+4. Airspace is checked today in an FAA-approved app, and the result is noted in the flight log.
+5. Wind is 8 m/s or less. No rain or snow is falling. Visibility and distance from clouds meet the Part 107 minimums listed in [faa-study/rules-for-this-mission.md](faa-study/rules-for-this-mission.md).
+6. The behavior to be flown has already run in the simulator.
+7. Failsafes are set and were tested on the ground: lost radio link, low battery, geofence.
+8. People are behind you and at least 10 m from the aircraft. No one is under the flight path.
+9. Wildlife limits in MISSION.md are met. If an animal reacts, land and leave.
+10. You have said aloud what you will do if it flies away, drops, or loses link.
 
 ## Lithium battery procedure
 

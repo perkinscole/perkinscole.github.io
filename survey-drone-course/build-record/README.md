@@ -18,6 +18,6 @@ File names: `YYYY-MM-DD-short-name`, for example `2027-01-14-w2-continuity.md`. 
 
 Never delete a record that turned out wrong. Add a new one that says what changed and why.
 
-Keep personal data out: no home address, no phone numbers, no scans of your certificate or ID. The log holds your certificate number only if you choose to keep this repository private.
+Keep personal data out: no home address, no phone numbers, no scans of your certificate or ID. In the flight log, initials are enough for the pilot and observer columns.
 
 The columns of `flight-log.csv` are explained in [module-0-setup/build-record-setup.md](../module-0-setup/build-record-setup.md).

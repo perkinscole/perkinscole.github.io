@@ -18,9 +18,10 @@ Usage:
     python3 geotag.py flight.csv photos/ tagged/ --ground-elev-m 85 --geo-only
 
 alt_m in the CSV is height above the takeoff point. EXIF GPSAltitude and
-geo.txt want height above sea level, so give --ground-elev-m (the takeoff
-point's elevation from a topographic map). Without it the height above takeoff
-is written and the report says so.
+geo.txt want height above sea level. If the CSV has the Module 2 logger's
+alt_msl_m column, that is used. If not, give --ground-elev-m (the takeoff
+point's elevation from a topographic map). With neither, the height above
+takeoff is written and the report says so.
 """
 
 from __future__ import annotations
@@ -157,6 +158,18 @@ def read_gps_exif(path: str) -> dict | None:
     }
 
 
+def height_for_tag(photo: sl.Photo, ground_elev_m: float = 0.0) -> float:
+    """Height above sea level for EXIF and geo.txt.
+
+    Uses the logger's alt_msl_m column when the row has one. Otherwise adds
+    ground_elev_m to alt_m (height above the takeoff point).
+    """
+    try:
+        return float(photo.raw.get("alt_msl_m", ""))
+    except (TypeError, ValueError):
+        return photo.alt_m + ground_elev_m
+
+
 def geo_txt_lines(photos: list[sl.Photo], ground_elev_m: float = 0.0) -> list[str]:
     """Lines of an OpenDroneMap geo.txt in EPSG:4326 (plain latitude and longitude).
 
@@ -167,7 +180,7 @@ def geo_txt_lines(photos: list[sl.Photo], ground_elev_m: float = 0.0) -> list[st
     for p in photos:
         if " " in p.filename:
             raise ValueError(f"row {p.row}: file name has a space, geo.txt cannot hold it")
-        lines.append(f"{p.filename} {p.lon:.7f} {p.lat:.7f} {p.alt_m + ground_elev_m:.2f}")
+        lines.append(f"{p.filename} {p.lon:.7f} {p.lat:.7f} {height_for_tag(p, ground_elev_m):.2f}")
     return lines
 
 
@@ -189,7 +202,7 @@ def geotag_folder(csv_path: str, photo_dir: str, out_dir: str, ground_elev_m: fl
             continue
         result["backend"] = write_gps_exif(
             src, os.path.join(out_dir, p.filename),
-            p.lat, p.lon, p.alt_m + ground_elev_m, p.time, backend)
+            p.lat, p.lon, height_for_tag(p, ground_elev_m), p.time, backend)
         result["tagged"] += 1
     return result
 
@@ -207,8 +220,9 @@ def main() -> int:
                            args.ground_elev_m or 0.0, args.geo_only)
     print(f"{result['rows']} rows read, {result['tagged']} photos tagged "
           f"(backend: {result['backend']}), geo.txt written to {args.out_dir}")
-    if args.ground_elev_m is None:
-        print("NOTE: no --ground-elev-m given. Heights written are above the takeoff point, not sea level.")
+    if args.ground_elev_m is None and "alt_msl_m" not in sl.read_fieldnames(args.csv):
+        print("NOTE: no alt_msl_m column and no --ground-elev-m. "
+              "Heights written are above the takeoff point, not sea level.")
     if result["unparsed"]:
         print(f"WARNING: {len(result['unparsed'])} unparsed row(s). Run check_coverage.py first.")
     if result["missing"]:

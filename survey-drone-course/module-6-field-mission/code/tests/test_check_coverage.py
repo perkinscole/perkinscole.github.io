@@ -102,3 +102,25 @@ def test_missing_column_is_an_error(tmp_path):
         assert "alt_m" in str(exc)
     else:
         raise AssertionError("expected ValueError")
+
+
+def test_optional_logger_columns_are_checked(dataset, tmp_path):
+    with open(os.path.join(dataset, "flight.csv"), newline="") as f:
+        rows = list(csv.DictReader(f))
+    for i, r in enumerate(rows):
+        r.update(fix_type="3", hdop="0.9", pos_age_s="0.120", alt_msl_m="150.00")
+    rows[30]["fix_type"] = "2"
+    rows[31]["pos_age_s"] = "1.400"
+    path = tmp_path / "flight.csv"
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+    report = cc.run_checks(str(path))
+    assert "3D GPS fix on every photo" in report.failures
+    assert "hdop 2 or lower" not in report.failures
+    assert any(n.startswith("position no older") for n in report.failures)
+
+    import geotag
+    photos, _ = sl.read_logger_csv(str(path))
+    assert geotag.geo_txt_lines(photos[:1])[1].endswith(" 150.00")

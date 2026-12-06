@@ -53,7 +53,7 @@ Module 1 teaches the first charge. Do not charge a pack before that lesson.
 
 ## Step 3. Static electricity basics (3 min)
 
-Electrostatic discharge (ESD) is the small spark you feel after walking on carpet. A spark far too small to feel can damage a bare circuit board. On this aircraft the bare boards are the Raspberry Pi, the camera module, the Pixhawk's connectors and the Remote ID module.
+Electrostatic discharge (ESD) is the small spark you feel after walking on carpet. A spark far too small to feel can damage a bare circuit board. On this aircraft the bare boards are the Raspberry Pi, the camera module, and the Pixhawk's open connectors.
 
 Set the bench up so the habit is easy:
 

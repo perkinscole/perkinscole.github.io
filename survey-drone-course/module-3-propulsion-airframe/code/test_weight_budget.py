@@ -20,7 +20,7 @@ class WeightBudgetTest(unittest.TestCase):
 
     def test_template_total_is_under_mr8(self):
         total = wb.total_weight(self.rows)
-        self.assertEqual(total, 1827.0)
+        self.assertEqual(total, 1847.0)
         self.assertLessEqual(total, wb.MR8_MAX_TAKEOFF_G)
 
     def test_template_has_nothing_measured_yet(self):

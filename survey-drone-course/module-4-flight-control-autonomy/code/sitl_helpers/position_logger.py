@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Log simulated photo positions from SITL, in the payload logger's CSV layout.
 
-AIRCRAFT.md says the Module 2 payload logger writes one CSV row per photo with
-time, latitude, longitude, height and file name. Module 2's code was not in the
-repository when this file was written, so this script codes against that
-description. If your Module 2 logger exists, use it instead and point its
-MAVLink connection at SITL (see Lesson 2). Keep this script as the check.
+The real tool for this job is your Module 2 payload logger, pointed at SITL:
+
+    cd ../../module-2-sensing-payloads/code/payload_logger
+    python3 -m payload_logger --source mavlink --device tcp:127.0.0.1:5763 \
+        --camera fake --min-height 50 --out ./sitl-survey
+
+This script is the fallback and the cross-check. It writes only the five
+columns Module 2 marks as required: time_utc, lat, lon, alt_m, filename.
 
     python3 -m sitl_helpers.position_logger --connect tcp:127.0.0.1:5763 --out sim_photos.csv
 
@@ -24,7 +27,8 @@ from datetime import datetime, timezone
 
 from .link import Link
 
-HEADER = ["time_utc", "latitude", "longitude", "height_m", "file_name"]
+# The five columns Module 2 marks as required (csvlog.REQUIRED_COLUMNS).
+HEADER = ["time_utc", "lat", "lon", "alt_m", "filename"]
 R = 6378137.0
 
 

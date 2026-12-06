@@ -18,7 +18,7 @@ Examples
   python3 analyze.py record --port /dev/ttyACM0 --out my_stream.csv
   python3 analyze.py table --stream my_stream.csv --meter my_meter.csv
   python3 analyze.py table --stream sample_stream_SYNTHETIC.csv \
-      --meter sample_meter_SYNTHETIC.csv --takeoff-g 1824
+      --meter sample_meter_SYNTHETIC.csv --takeoff-g 1847
 """
 
 import argparse

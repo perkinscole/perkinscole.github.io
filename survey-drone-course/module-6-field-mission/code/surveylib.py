@@ -3,7 +3,8 @@
 Reads the payload logger CSV, converts positions to local meters and splits a
 flight into transects (the straight parallel survey lines of MR-4).
 
-Assumed payload logger columns (Module 2 owns the real list, check its README):
+Payload logger columns this module depends on. They are the REQUIRED_COLUMNS
+in module-2-sensing-payloads/code/payload_logger/payload_logger/csvlog.py:
 
     time_utc   ISO 8601 UTC time of the photo, for example 2027-03-06T14:00:02.300Z
     lat        latitude in decimal degrees, WGS84
@@ -11,7 +12,8 @@ Assumed payload logger columns (Module 2 owns the real list, check its README):
     alt_m      height above the takeoff point in meters
     filename   photo file name, no folder
 
-Any other columns are kept and ignored by the checks.
+The logger writes more columns. These scripts use four of them when present
+(alt_msl_m, fix_type, hdop, pos_age_s) and keep the rest untouched.
 """
 
 from __future__ import annotations

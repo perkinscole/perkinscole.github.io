@@ -128,7 +128,7 @@ Gap map row: Propulsion and structures. Module 3.
 
 | You saw | Mark | Change |
 | --- | --- | --- |
-| Predictions matched (most bending stress at the fixed end, doubling stiffens by about half or better depending on how well the beams are pinned together), 1.0 kg of thrust per motor, yaw torque explained, KV known as rpm per volt | Skip | Skip the Concept parts of the Module 3 lessons on propulsion and on structures |
+| Predictions matched (most bending stress at the fixed end, the tip drop falls to about half, or to less than half if the beams are pinned so tightly that they cannot slide on each other), 1.0 kg of thrust per motor, yaw torque explained, KV known as rpm per volt | Skip | Skip the Concept parts of the Module 3 lessons on propulsion and on structures |
 | Structures sound, propulsion terms new (the expected result for a VEX builder) | Shorten | Shorten the Module 3 lesson on structures. Run the propulsion and thrust stand lessons in full |
 | Predictions were guesses, or you did not measure the drop as a number | Keep | Module 3 as written |
 | You could not say why 1 to 1 thrust is not enough | Extend | Before Module 3, spend 20 minutes on what "hover", "climb" and "control margin" each need from the motors |

@@ -136,8 +136,8 @@ class AnalyzeTest(unittest.TestCase):
             analyze.interpolate(table, "a", 11, "b")
 
     def test_hover_point_is_inside_the_table(self):
-        hover = analyze.hover_point(self.table, 1824)
-        self.assertEqual(hover["thrust_g"], 456)
+        hover = analyze.hover_point(self.table, 1847)
+        self.assertEqual(hover["thrust_g"], 461.75)
         self.assertTrue(60 < hover["throttle_pct"] < 70)
         self.assertTrue(5 < hover["g_per_w"] < 10)
 
@@ -148,14 +148,14 @@ class AnalyzeTest(unittest.TestCase):
     def test_mission_verdict(self):
         """Passes on the starter code, and checks your version once you write it."""
         try:
-            verdict = analyze.mission_verdict(self.table, 1824)
+            verdict = analyze.mission_verdict(self.table, 1847)
         except NotImplementedError:
             return  # TODO(learner) not done yet
         self.assertIs(verdict["thrust_to_weight_ok"], True)   # the synthetic motor gives about 2.4 to 1
         self.assertIn("hover_throttle_ok", verdict)
 
     def test_cli_runs_on_sample(self):
-        self.assertEqual(analyze.main(["table", "--stream", STREAM, "--meter", METER, "--takeoff-g", "1824"]), 0)
+        self.assertEqual(analyze.main(["table", "--stream", STREAM, "--meter", METER, "--takeoff-g", "1847"]), 0)
 
 
 if __name__ == "__main__":

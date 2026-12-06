@@ -31,6 +31,8 @@ Each two-week module runs in this order: Lesson 1, Lesson 2, Build Session A, Le
 
 Study for the FAA remote pilot exam runs alongside Modules 1 to 4. The plan is in [faa-study/](faa-study/README.md). Take the exam before Module 6.
 
+The first outdoor flights are in Modules 4 and 5. They need the certificate too. If you do not hold it by then, those flights wait: you finish Modules 4 and 5 in the simulator and on the ground, and fly the test cards as soon as the certificate arrives, before Module 6. Passing the exam by the end of Week 6 avoids the wait.
+
 ## Files every lesson touches
 
 - [PROGRESS.md](PROGRESS.md): one row per session. Fill it in at the end of each session.

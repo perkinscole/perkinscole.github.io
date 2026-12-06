@@ -9,7 +9,8 @@ Reports, in this order:
     3. Along-track overlap on each transect against MR-5 (75%).
     4. Cross-track overlap between neighboring transects against MR-5 (65%).
     5. Area covered against MR-4 and photo time span against MR-7.
-    6. With --photos: camera clock in each photo's EXIF against the CSV time.
+    6. GPS fix, hdop and position age, if the logger wrote those columns (MR-6).
+    7. With --photos: camera clock in each photo's EXIF against the CSV time.
 
 Usage:
     python3 check_coverage.py flight.csv
@@ -37,6 +38,8 @@ GAP_ALONG_OVERLAP = 0.60       # a photo pair below this is a gap (a missed phot
 HEIGHT_TOLERANCE_M = 5.0       # allowed mean deviation from the planned height
 MAX_SPEED_MS = 12.0            # no quadcopter of ours moves faster between photos
 CLOCK_TOLERANCE_S = 2.0        # camera clock against logger time
+MAX_HDOP = 2.0                 # hdop: a GPS geometry number, lower is better. Set with Module 2's notes
+MAX_POSITION_AGE_S = 0.5       # age of the autopilot position when the photo was taken
 LONG_SIDE_ACROSS_TRACK = True  # how the camera sits in the pod. Check your pod drawing.
 
 
@@ -230,6 +233,36 @@ def check_overlap(photos, expected_lines, report: Report) -> None:
                  "Takeoff and landing times come from the flight log, not from this file")
 
 
+def _num(photo, column):
+    try:
+        return float(photo.raw.get(column, ""))
+    except (TypeError, ValueError):
+        return None
+
+
+def check_fix_quality(photos, report: Report) -> None:
+    """Uses the Module 2 logger's optional columns when they are in the file."""
+    columns = [c for c in ("fix_type", "hdop", "pos_age_s") if any(c in p.raw for p in photos[:1])]
+    report.say()
+    report.say("6. Position quality columns (MR-6)")
+    if not columns:
+        report.say("[SKIP] no fix_type, hdop or pos_age_s column in this file")
+        return
+    if "fix_type" in columns:
+        bad = [p.row for p in photos if (_num(p, "fix_type") or 0) < 3]
+        report.check("3D GPS fix on every photo", not bad,
+                     f"{len(bad)} photo(s) without a 3D fix" + (f" at rows {bad[:10]}" if bad else ""))
+    if "hdop" in columns:
+        bad = [p.row for p in photos if (_num(p, "hdop") or 0) > MAX_HDOP]
+        report.check(f"hdop {MAX_HDOP:g} or lower", not bad,
+                     f"{len(bad)} photo(s) above" + (f" at rows {bad[:10]}" if bad else ""))
+    if "pos_age_s" in columns:
+        bad = [p.row for p in photos if (_num(p, "pos_age_s") or 0) > MAX_POSITION_AGE_S]
+        report.check(f"position no older than {MAX_POSITION_AGE_S:g} s when the photo was taken", not bad,
+                     f"{len(bad)} photo(s) with an older position" + (f" at rows {bad[:10]}" if bad else "")
+                     + ". At 5 m/s, 1 s of age is 5 m, the whole MR-6 allowance")
+
+
 def read_exif_time(path: str):
     """Return the camera's DateTimeOriginal as a UTC datetime, or None.
 
@@ -257,7 +290,7 @@ def read_exif_time(path: str):
 
 def check_clock(photos, photo_dir, report: Report) -> None:
     report.say()
-    report.say("6. Camera clock against logger time")
+    report.say("7. Camera clock against logger time")
     offsets, missing = [], []
     for p in photos:
         path = os.path.join(photo_dir, p.filename)
@@ -301,6 +334,7 @@ def run_checks(csv_path: str, bbox=None, expected_lines=None, photo_dir=None,
     sl.to_local(photos)
     check_height(photos, planned_height, report)
     check_overlap(photos, expected_lines, report)
+    check_fix_quality(photos, report)
     if photo_dir:
         check_clock(photos, photo_dir, report)
     report.say()
