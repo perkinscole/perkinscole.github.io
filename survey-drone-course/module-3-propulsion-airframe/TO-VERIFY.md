@@ -56,7 +56,7 @@ Written 2026-12-06. In the authoring environment, pages on ardupilot.org, docs.h
 | Pi 4 board 85 x 56 mm, holes 58 x 49 mm, first row 3.5 mm from the edge, M2.5 | `cad/payload_pod.scad` | [Pi 4 mechanical drawing](https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-mechanical-drawing.pdf) |
 | Camera Module 3 holes 21 x 12.5 mm, M2, lens in line with one hole row, about 25 x 24 x 11.5 mm | `cad/payload_pod.scad` | [Camera Module 3 mechanical drawing](https://datasheets.raspberrypi.com/camera/camera-module-3-standard-mechanical-drawing.pdf) |
 | BEC size 45 x 20 mm | `cad/payload_pod.scad` | Measure yours |
-| `payload_pod.scad` compiles and the tray prints without supports | Lesson 3 | OpenSCAD was not available. Open the file, press F5, read the console, and check the preview before printing |
+| The `payload_pod.scad` tray prints without supports and fits the parts | Lesson 3 | The file compiles in OpenSCAD with its placeholder dimensions (preview in `cad/payload_pod_preview.png`). It has not been printed or test-fitted. Enter your measured rail spacing, check the preview, and test-fit before flight |
 
 ## Unchecked: standards and rules cited in industry notes
 
