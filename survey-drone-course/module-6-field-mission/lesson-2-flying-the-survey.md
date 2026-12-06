@@ -48,7 +48,7 @@ A field flight is a test card with more ways to go wrong, so you prepare three t
 - Plan on less flight time than your Module 5 flights gave, and measure how much.
 - Never charge a cold pack. Let it reach room temperature first.
 
-**After a failsafe or a crash.** Make the aircraft safe (disarm, unplug, pack in the box if damaged), check people, then write what happened before you touch a log. Under 14 CFR 107.9 the remote pilot in command reports to the FAA within 10 calendar days if the flight caused serious injury or loss of consciousness to any person, or damage to property other than the aircraft that costs more than $500 to repair or replace. Read the rule text itself before your first flight. The link is under Sources.
+**After a failsafe or a crash.** Make the aircraft safe (disarm, unplug, pack in the box if damaged), check people, then write what happened before you touch a log. As summarized in search results for 14 CFR 107.9 (the rule page itself could not be opened), the remote pilot in command reports to the FAA within 10 calendar days if the flight caused serious injury or loss of consciousness to any person, or damage to property other than the aircraft that costs more than $500 to repair or replace. Read the rule text itself before your first flight. The link is under Sources.
 
 ## 3. Bench demo (20 min)
 

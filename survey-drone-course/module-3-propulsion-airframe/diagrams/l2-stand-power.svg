@@ -34,8 +34,7 @@
 <rect x="310" y="220" width="160" height="70" rx="4" fill="#dff0e1" stroke="#222222" stroke-width="2"/>
 <text x="390" y="259.9" font-size="14" text-anchor="middle" font-weight="normal" fill="#111111">Pixhawk 6C</text>
 <line x1="360" y1="130" x2="360" y2="220" stroke="#222222" stroke-width="2" marker-end="url(#a222222)"/>
-<text x="250" y="180" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">PM02 cable to</text>
-<text x="250" y="198" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">POWER1</text>
+<text x="372" y="196" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">PM02 cable to POWER1</text>
 <path d="M470,240 L695,240 L695,130" stroke="#b59a00" stroke-width="3" fill="none" marker-end="url(#ab59a00)"/>
 <text x="480" y="232" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">W9: main out 1, signal and ground</text>
 <rect x="100" y="220" width="150" height="70" rx="4" fill="#eeeeee" stroke="#222222" stroke-width="2"/>

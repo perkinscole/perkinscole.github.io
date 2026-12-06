@@ -31,32 +31,30 @@
   <rect x="640" y="182" width="140" height="36" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
   <text x="710.0" y="204.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ESC 4 + M4</text>
   <polyline points="510,92 575,92 575,200 640,200" fill="none" stroke="#c62828" stroke-width="2"/>
-  <text x="575" y="240" font-size="14" text-anchor="middle" fill="#1a1a1a">XT30 x 4, black returns not drawn</text>
   <rect x="190" y="250" width="320" height="190" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
   <text x="350" y="345" font-size="16" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Pixhawk 6C</text>
-  <text x="220" y="272" font-size="14" text-anchor="middle" fill="#1a1a1a">POWER1</text>
+  <text x="235" y="272" font-size="14" text-anchor="middle" fill="#1a1a1a">POWER1</text>
   <text x="330" y="272" font-size="14" text-anchor="middle" fill="#1a1a1a">GPS1</text>
   <text x="440" y="272" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM1</text>
-  <text x="220" y="430" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM2</text>
+  <text x="235" y="430" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM2</text>
   <text x="330" y="430" font-size="14" text-anchor="middle" fill="#1a1a1a">TELEM3</text>
   <text x="450" y="430" font-size="14" text-anchor="middle" fill="#1a1a1a">MAIN OUT 1 to 4</text>
   <line x1="250" y1="140" x2="220" y2="250" stroke="#777777" stroke-width="3"/>
   <text x="160" y="200" font-size="14" text-anchor="middle" fill="#1a1a1a">6 pin, drawn</text>
   <line x1="330" y1="250" x2="330" y2="205" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="338" y="200" font-size="14" text-anchor="start" fill="#1565c0">W6: you draw</text>
-  <line x1="440" y1="250" x2="470" y2="205" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="478" y="200" font-size="14" text-anchor="start" fill="#1565c0">W7: you draw</text>
+  <text x="338" y="215" font-size="14" text-anchor="start" fill="#1565c0">W6: you draw</text>
+  <line x1="440" y1="250" x2="440" y2="205" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="448" y="215" font-size="14" text-anchor="start" fill="#1565c0">W7: you draw</text>
   <line x1="220" y1="440" x2="220" y2="490" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
   <text x="150" y="510" font-size="14" text-anchor="start" fill="#1565c0">W3: you draw, pin by pin</text>
   <line x1="330" y1="440" x2="330" y2="540" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
   <text x="270" y="560" font-size="14" text-anchor="start" fill="#1565c0">W8: you draw, pin by pin</text>
   <line x1="450" y1="440" x2="480" y2="490" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
   <text x="430" y="510" font-size="14" text-anchor="start" fill="#1565c0">W9: you draw</text>
-  <polyline points="445,140 445,175 560,175" fill="none" stroke="#c62828" stroke-width="3"/>
-  <text x="565" y="170" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">W2 tap</text>
-  <line x1="560" y1="175" x2="610" y2="175" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
-  <text x="565" y="196" font-size="14" text-anchor="start" fill="#1565c0">from here on: you draw</text>
-  <text x="565" y="216" font-size="14" text-anchor="start" fill="#1565c0">F1, BEC, P-PI</text>
+  <polyline points="500,140 500,165 560,165 560,200" fill="none" stroke="#c62828" stroke-width="3"/>
+  <line x1="560" y1="200" x2="560" y2="240" stroke="#777777" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="570" y="250" font-size="14" text-anchor="start" fill="#1a1a1a" font-weight="bold">W2 from the tap on:</text>
+  <text x="570" y="270" font-size="14" text-anchor="start" fill="#1565c0">you draw F1, BEC, P-PI</text>
   <rect x="20" y="330" width="120" height="80" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
   <text x="80.0" y="365.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">Raspberry Pi 4</text>
   <text x="80.0" y="384.4" font-size="14" text-anchor="middle" fill="#1a1a1a">40 pin header</text>
@@ -71,5 +69,5 @@
   <rect x="600" y="460" width="180" height="60" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="6 4"/>
   <text x="690.0" y="494.9" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">ELRS receiver</text>
   <rect x="20" y="580" width="760" height="30" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
-  <text x="35" y="600" font-size="14" text-anchor="start" fill="#1a1a1a">W5 is retired. Write it in your wire list as not used, so the numbering has no silent gap.</text>
+  <text x="35" y="600" font-size="14" text-anchor="start" fill="#1a1a1a">ESC black returns are not drawn here. W5 is retired: list it as not used so the numbering has no gap.</text>
 </svg>

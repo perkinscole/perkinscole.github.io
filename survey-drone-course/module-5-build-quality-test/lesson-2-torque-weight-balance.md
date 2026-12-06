@@ -23,7 +23,7 @@ A mechanic finishes a propeller installation and paints a stripe across each nut
 
 ## 2. Concept (12 min)
 
-**Clamp load.** A screw holds parts by being stretched. Tightening stretches it a tiny amount, like a stiff spring, and the spring squeezes the parts together. That squeeze is the clamp load. Its friction stops the parts sliding. Parts that slide under vibration work the screw loose.
+**Clamp load.** A screw holds parts by being stretched. Tightening stretches it slightly, like a stiff spring, and the spring squeezes the parts together. That squeeze is the clamp load. Its friction stops the parts sliding. Parts that slide under vibration work the screw loose.
 
 **Torque** is turning effort: force times distance from the center, in newton meters (N m). We control torque because we cannot see clamp load. Most of the torque you apply is used up by friction under the head and in the threads, and only the rest stretches the screw. So the same torque gives a different clamp load on dry threads, oily threads and threads wet with thread locker. A torque value means little without its thread condition.
 

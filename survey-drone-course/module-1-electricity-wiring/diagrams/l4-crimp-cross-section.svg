@@ -22,7 +22,7 @@
   <text x="200" y="220" font-size="14" text-anchor="middle" fill="#1a1a1a">strands visible</text>
   <line x1="446" y1="140" x2="470" y2="185" stroke="#1a1a1a" stroke-width="2"/>
   <text x="480" y="202" font-size="14" text-anchor="middle" fill="#1a1a1a">strand ends show 0.5 mm past the crimp</text>
-  <line x1="426" y1="158" x2="426" y2="228" stroke="#1a1a1a" stroke-width="2"/>
+  <line x1="324" y1="158" x2="324" y2="232" stroke="#1a1a1a" stroke-width="2"/>
   <text x="426" y="246" font-size="14" text-anchor="middle" fill="#1a1a1a">bellmouth: small flare, no sharp edge on the strands</text>
   <text x="20" y="290" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">Cross-sections through the conductor crimp</text>
   <polygon points="98,350 134,346 140,358 146,346 182,350 188,406 92,406" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="2"/>

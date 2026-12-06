@@ -42,5 +42,5 @@
 <text x="20" y="325" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">T1 to T4 are the load cell's own leads (about 28 AWG). Colors vary between makers: check the label on yours.</text>
 <text x="20" y="343" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">T5 to T8 are 26 AWG jumper wires. Power the HX711 from 3.3 V so its data line matches the Pico.</text>
 <text x="20" y="361" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">If thrust reads negative, the calibration fixes the sign. Do not rewire for that.</text>
-<text x="20" y="400" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">The Pico's USB cable to the laptop carries power and the CSV data.</text>
+<text x="20" y="392" font-size="14" text-anchor="start" font-weight="normal" fill="#111111">If your HX711 board has both VCC and VDD pins, join both to 3V3(OUT). The Pico's USB cable carries power and data.</text>
 </svg>

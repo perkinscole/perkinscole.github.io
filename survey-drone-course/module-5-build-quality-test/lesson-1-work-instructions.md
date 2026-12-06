@@ -96,7 +96,7 @@ You write a work instruction and prove it on a practice wire before it touches t
 
 **Definition of done**
 
-- WI-001 is signed on every step, with a bought-off inspection point, and the BEC output reads between 4.9 V and 5.3 V with the Pi connected.
+- WI-001 is signed on every step, with a bought-off inspection point, and the BEC output reads inside the limits on your Module 1 test card with the Pi connected (if that card gives none, use 4.9 V to 5.3 V).
 - Every wire on the wire list has a pass or an NCR against it. Open NCR count is zero, or each open one is listed as carry over.
 - The traceability table has a number and a photo for every item in step 2.
 

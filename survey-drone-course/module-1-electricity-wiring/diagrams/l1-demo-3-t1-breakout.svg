@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#1a1a1a">
-  <title>Test lead T1: JST-GH 6 pin breakout for TELEM ports</title>
-  <desc>Six pre-crimped JST-GH leads in a 6 position housing, each far end in its own single 0.1 inch housing with a numbered flag. Table of the TELEM2 signals to confirm by measurement.</desc>
+  <title>Stage 3: test lead T1, a JST-GH 6 pin breakout</title>
+  <desc>Six pre-crimped JST-GH leads in a 6 position housing, each far end clamped in its own numbered screw terminal. Table of the TELEM2 signals to confirm by measurement.</desc>
   <rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
-  <text x="20" y="30" font-size="18" font-weight="bold">Test lead T1: JST-GH 6 pin breakout for TELEM ports</text>
+  <text x="20" y="30" font-size="18" font-weight="bold">Stage 3: test lead T1, a JST-GH 6 pin breakout</text>
   <rect x="30" y="90" width="110" height="230" rx="4" fill="#f2f2f2" stroke="#1a1a1a" stroke-width="2"/>
   <text x="85.0" y="181.4" font-size="14" text-anchor="middle" fill="#1a1a1a" font-weight="bold">GH housing</text>
   <text x="85.0" y="200.4" font-size="14" text-anchor="middle" fill="#1a1a1a">6 position</text>
@@ -54,13 +54,12 @@
   <polyline points="696,164 670,140" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
   <polyline points="696,196 670,215" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
   <text x="668" y="132" font-size="14" text-anchor="middle" fill="#c62828">red probe on T1-2</text>
-  <text x="668" y="100" font-size="14" text-anchor="start" fill="#1a1a1a"></text>
   <text x="700" y="236" font-size="14" text-anchor="middle" fill="#1a1a1a">black probe on T1-6</text>
   <text x="700" y="262" font-size="14" text-anchor="middle" fill="#1a1a1a">pin 2 to pin 6:</text>
   <text x="700" y="282" font-size="14" text-anchor="middle" fill="#1a1a1a">about 3.3 V idle</text>
   <rect x="30" y="345" width="740" height="110" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
   <text x="45" y="369" font-size="14" text-anchor="start" fill="#1a1a1a">Pin order is from the Pixhawk Connector Standard (DS-009). Confirm it on the Holybro pinout page.</text>
   <text x="45" y="390" font-size="14" text-anchor="start" fill="#1a1a1a">Find pin 1 on a kit cable: it is the red wire. Copy its position. Then prove it: pin 1 to pin 6 reads about 5 V.</text>
-  <text x="45" y="411" font-size="14" text-anchor="start" fill="#1a1a1a">Each far end sits in its own single housing so two probes cannot bridge neighbors.</text>
+  <text x="45" y="411" font-size="14" text-anchor="start" fill="#1a1a1a">Each far end is clamped in its own screw terminal, so two probes cannot bridge neighbors.</text>
   <text x="45" y="432" font-size="14" text-anchor="start" fill="#1a1a1a">Never let lead 1 (5 V) touch leads 2 to 5. They are 3.3 V pins.</text>
 </svg>

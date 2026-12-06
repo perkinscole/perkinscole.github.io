@@ -26,7 +26,7 @@ A **survey protocol** is one page that fixes, before any data exists, what you w
 
 1. **Question.** The one in MISSION.md, as the biologist rewords it.
 2. **Area.** The survey box, with corner coordinates.
-3. **Transects.** The straight parallel flight lines (MR-4). Spacing comes from the photo footprint and the overlap in MR-5.
+3. **Transects.** The straight parallel flight lines (MR-4).
 4. **Height and speed.** 60 m and 5 m/s by default (MR-3).
 5. **Time of day and season.** Leaves off, good light, and outside any period the biologist rules out.
 6. **Disturbance limits and stop rules.** MR-10, with the biologist's numbers in place of the placeholders.
@@ -42,7 +42,7 @@ The transect numbers follow from the camera. At 60 m one photo covers about 81 m
 
 ![Transect layout](diagrams/l1-transect-layout.svg)
 
-**What published guidance says about disturbance.** Two papers are the usual starting point. Their pages could not be opened while this lesson was written, so what follows is limited to their abstracts and summaries as returned by web search. Read both with your biologist.
+**What published guidance says about disturbance.** Two papers are the usual starting point. Their pages could not be opened while this lesson was written, so what follows comes only from abstracts and summaries returned by web search. Read both with your biologist.
 
 - Hodgson and Koh (2016) propose a code of practice: act with caution where evidence is missing, follow aviation rules, seek ethics approval where appropriate, launch and recover away from animals, stop if the flight is disruptive, and report methods in full.
 - Mulero-Pázmány and others (2017) reviewed published flights. Their abstract reports that flights aimed at the animals, larger aircraft and fuel engines drew the strongest reactions, and that birds reacted more readily than other groups.

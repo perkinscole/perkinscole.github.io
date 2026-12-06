@@ -33,6 +33,8 @@ module SurveyPayload {
     # ----------------------------------------------------------------------
 
     @ Ground distance between photos, in meters.
+    @ The default is a quarter of the 46 m along-track footprint at 60 m.
+    @ Replace it with the number you worked out in Module 2 Lesson 4.
     @ The autocoder adds the commands TRIGGER_DISTANCE_PRM_SET and
     @ TRIGGER_DISTANCE_PRM_SAVE. They are the "set trigger distance" command.
     param TRIGGER_DISTANCE: F32 default 11.5
