@@ -9,6 +9,7 @@
 - The aircraft, props off, with the Pi on plug P-PI (W2 and W3 from Module 1) and a charged battery
 - The Pi's microSD card with Raspberry Pi OS (64-bit) written by Raspberry Pi Imager, with your Wi-Fi and SSH turned on in Imager's settings
 - Camera Module 3 and its ribbon cable (W4)
+- This repository cloned on the Pi at `~/survey-drone-course` (`git clone`, or copy the folder over with `scp`)
 - Tape measure, 300 mm ruler, masking tape, a wall
 - Smoke stopper, multimeter
 - `code/payload_logger/tools/still.py`

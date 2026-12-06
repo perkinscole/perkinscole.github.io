@@ -28,7 +28,7 @@ Exact part numbers, suppliers and prices are in [PARTS.md](PARTS.md).
 
 - Highest voltage on the aircraft: 16.8 V (4S pack, fully charged). The course limit is 24 V DC.
 - Per cell: 4.20 V full, 3.70 V nominal, 3.80 V for storage, 3.50 V under load is the land-now level. Never below 3.30 V.
-- Pack: 16.8 V full, 15.2 V storage, 14.0 V land-now.
+- Pack: 16.8 V full, 15.2 V storage, 14.4 V return-to-launch (the low battery failsafe set in Module 4), 14.0 V land-now.
 
 ## Wire list
 

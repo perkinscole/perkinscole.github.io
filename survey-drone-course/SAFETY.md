@@ -21,7 +21,7 @@ Every lesson that involves power or flight starts with this. Say each line aloud
 4. Airspace is checked today in an FAA-approved app, and the result is noted in the flight log.
 5. Wind is 8 m/s or less. No rain or snow is falling. Visibility and distance from clouds meet the Part 107 minimums listed in [faa-study/rules-for-this-mission.md](faa-study/rules-for-this-mission.md).
 6. The behavior to be flown has already run in the simulator.
-7. Failsafes are set and were tested on the ground: lost radio link, low battery, geofence.
+7. Failsafes are set: lost radio link, low battery, geofence. Lost radio link was tested on the ground with props off. Low battery and geofence were tested in the simulator.
 8. People are behind you and at least 10 m from the aircraft. No one is under the flight path.
 9. Wildlife limits in MISSION.md are met. If an animal reacts, land and leave.
 10. You have said aloud what you will do if it flies away, drops, or loses link.

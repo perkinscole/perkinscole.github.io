@@ -32,7 +32,7 @@ Lessons cite these by number. Module 7 turns them into a verification matrix.
 | MR-1 | Detect | Beaver lodges and dams 2 m across or larger |
 | MR-2 | Image detail | Ground sample distance (the ground width one pixel covers) of 3 cm or smaller |
 | MR-3 | Survey height | 60 m above ground. Never below 50 m over the wetland. Never above 120 m (the 400 ft FAA limit) |
-| MR-4 | Coverage | Up to 6 hectares per flight, in straight parallel lines (transects). Larger sites take more flights |
+| MR-4 | Coverage | Up to 3 hectares per flight, in straight parallel lines (transects). Larger sites take more flights, so a 6 hectare site is two flights |
 | MR-5 | Overlap | Photos overlap 75% along the line and 65% between lines, so they can be stitched into one map |
 | MR-6 | Position stamp | Every photo is logged with latitude, longitude, height and time. Position error 5 m or smaller |
 | MR-7 | Flight time | Survey flight of 12 minutes or less, landing with at least 30% battery left |
@@ -41,6 +41,8 @@ Lessons cite these by number. Module 7 turns them into a verification matrix.
 | MR-10 | Wildlife | Take off and land at least 100 m from any lodge. No flight if the biologist reports nesting birds within 200 m. Stop and leave if any animal reacts to the aircraft |
 | MR-11 | Legal | FAA remote pilot certificate held, aircraft registered and marked, Remote ID broadcasting, written site permission in the build record |
 | MR-12 | Data out | A stitched map, a table of lodges and dams with coordinates, and a field report |
+
+MR-4 and MR-7 are planning estimates. Module 3 measures the real hover time on the thrust stand and Module 5 measures it in flight. If the measured time is short, reduce the area per flight. Do not cut the 30% battery reserve.
 
 MR-3 and MR-10 are starting values written without a biologist. Design rule 5 says a biologist sets them. Replace them in Module 0 or Module 6 Lesson 1, whichever comes first.
 
