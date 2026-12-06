@@ -241,7 +241,7 @@ def table_rows(features: list[Feature], public: bool = False) -> list[dict]:
         "type": f.feature_type,
         "lat": fmt_coord(f.lat, public),
         "lon": fmt_coord(f.lon, public),
-        "in_use": f.in_use if f.feature_type == "lodge" else ("held" if f.in_use == "yes" else f.in_use),
+        "in_use": f.in_use,
         "signs": "; ".join(f.signs) or "none",
         "marks_merged": len(f.marks),
     } for f in features]
@@ -291,7 +291,7 @@ def write_png(features: list[Feature], path: str, title: str) -> bool:
         filled = [(e, n) for f, e, n in pts if f.in_use == "yes"]
         hollow = [(e, n) for f, e, n in pts if f.in_use != "yes"]
         if filled:
-            ax.scatter(*zip(*filled), marker=marker, s=90, color=color, label=f"{kind}, in use or held")
+            ax.scatter(*zip(*filled), marker=marker, s=90, color=color, label=f"{kind}, in use")
         if hollow:
             ax.scatter(*zip(*hollow), marker=marker, s=90, facecolors="none", edgecolors=color,
                        linewidths=2, label=f"{kind}, not in use or unknown")
