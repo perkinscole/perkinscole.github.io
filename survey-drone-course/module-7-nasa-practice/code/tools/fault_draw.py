@@ -28,13 +28,13 @@ def read_fmea(path: str) -> list[dict[str, str]]:
         return [{k: (v or "").strip() for k, v in row.items()} for row in csv.DictReader(f)]
 
 
-def testable(row: dict[str, str]) -> bool:
+def has_proving_test(row: dict[str, str]) -> bool:
     test = row.get("proving_test", "")
     return bool(test) and "TODO" not in test.upper()
 
 
 def draw(rows: list[dict[str, str]], count: int, where: str | None, seed: int | None) -> list[dict[str, str]]:
-    pool = [r for r in rows if testable(r)]
+    pool = [r for r in rows if has_proving_test(r)]
     if where:
         pool = [r for r in pool if where.lower() in r["proving_test"].lower()]
     rng = random.Random(seed)
@@ -60,7 +60,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     rows = read_fmea(args.fmea)
-    untestable = [r["id"] for r in rows if not testable(r)]
+    untestable = [r["id"] for r in rows if not has_proving_test(r)]
     if untestable:
         print(f"No proving test yet, cannot be drawn: {', '.join(untestable)}\n")
     drawn = draw(rows, args.count, args.where, args.seed)

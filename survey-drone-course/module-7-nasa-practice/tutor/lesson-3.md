@@ -54,8 +54,6 @@ A sound answer: the standard applies to specific qualified hardware, tools and t
 
 Common wrong model: "it passed all the criteria I checked, so it meets the standard." Ask which requirements of the standard they did not check, and whether they know.
 
-For Session 3B, add if time allows: "What did you inspect after rework that was not the thing you reworked?"
-
 ## Photo review checklist
 
 Ask for photos. Review each against this list.

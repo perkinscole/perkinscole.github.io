@@ -4,7 +4,7 @@ MR-2,GSD 3 cm or smaller at 60 m,analysis,"Proposed: GSD arithmetic from AIRCRAF
 MR-3.1,Survey lines at 60 m plus or minus TBD,test,"Proposed: height trace from a survey flight log",,,,open,,
 MR-3.2,Not below 50 m over the wetland,test,"Proposed: lowest height over the survey area in the flight log, and the fence floor setting",,,,open,,
 MR-3.3,Not above 120 m,test,"Proposed: geofence ceiling test in SITL and the highest height in the flight log",,,,open,,
-MR-4,6 hectares per flight in transects,analysis,"Proposed: flight plan area and line count from the Module 4 survey grid",,,,open,,
+MR-4,3 hectares per flight in transects,analysis,"Proposed: flight plan area and line count from the Module 4 survey grid",,,,open,,
 MR-5,Overlap 75% along and 65% between lines,analysis,"Proposed: spacing from the photo log against the footprint, plus the stitch result",,,,open,,
 MR-6,Position stamp within 5 m,test,"Proposed: photo log positions against a surveyed or measured ground mark",,,,open,,
 MR-7.1,Survey flight 12 minutes or less,test,"Proposed: takeoff to landing time from the flight log",,,,open,,

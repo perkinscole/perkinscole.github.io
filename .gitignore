@@ -10,3 +10,8 @@ images/care-garden-1.mp4
 # Editor files
 *.swp
 *~
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/

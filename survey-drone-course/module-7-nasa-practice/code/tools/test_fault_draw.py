@@ -1,7 +1,7 @@
 import os
 import unittest
 
-from fault_draw import card, draw, read_fmea, testable
+from fault_draw import card, draw, read_fmea, has_proving_test
 
 TEMPLATE = os.path.join(os.path.dirname(__file__), "..", "..", "templates", "fmea.csv")
 
@@ -12,7 +12,7 @@ class FaultDrawTest(unittest.TestCase):
 
     def test_template_has_worked_and_unfinished_rows(self):
         self.assertEqual(len(self.rows), 8)
-        self.assertEqual([r["id"] for r in self.rows if not testable(r)], ["F-05", "F-07", "F-08"])
+        self.assertEqual([r["id"] for r in self.rows if not has_proving_test(r)], ["F-05", "F-07", "F-08"])
 
     def test_worked_rows_multiply_correctly(self):
         for r in self.rows:
@@ -22,7 +22,7 @@ class FaultDrawTest(unittest.TestCase):
     def test_draw_never_returns_untestable_rows(self):
         for seed in range(20):
             for r in draw(self.rows, 10, None, seed):
-                self.assertTrue(testable(r))
+                self.assertTrue(has_proving_test(r))
 
     def test_draw_is_repeatable_and_filtered(self):
         a = [r["id"] for r in draw(self.rows, 3, "sitl", 1)]

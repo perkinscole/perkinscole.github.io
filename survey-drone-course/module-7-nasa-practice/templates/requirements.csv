@@ -5,11 +5,11 @@ MR-3,,mission,survey height,"60 m above ground. Never below 50 m over the wetlan
 MR-3.1,MR-3,mission,survey height,,"The aircraft shall fly survey lines at 60 m above ground, plus or minus TBD m.","WORKED EXAMPLE. TBD is a number you owe: set it from your Module 4 flight logs."
 MR-3.2,MR-3,mission,survey height,,"The aircraft shall not descend below 50 m above ground while over the wetland.","WORKED EXAMPLE. Wildlife limit, to be confirmed by the biologist."
 MR-3.3,MR-3,mission,survey height,,"The aircraft shall not exceed 120 m above ground at any time.","WORKED EXAMPLE. FAA limit of 400 ft for small uncrewed aircraft."
-MR-4,,mission,coverage,"Up to 6 hectares per flight, in straight parallel lines (transects). Larger sites take more flights",,
+MR-4,,mission,coverage,"Up to 3 hectares per flight, in straight parallel lines (transects). Larger sites take more flights, so a 6 hectare site is two flights",,
 MR-5,,mission,overlap,"Photos overlap 75% along the line and 65% between lines, so they can be stitched into one map",,
 MR-6,,mission,position stamp,"Every photo is logged with latitude, longitude, height and time. Position error 5 m or smaller",,
 MR-7,,mission,flight time,"Survey flight of 12 minutes or less, landing with at least 30% battery left","SPLIT: two requirements in one line. See MR-7.1 and MR-7.2.",
-MR-7.1,MR-7,mission,flight time,,"The aircraft shall complete a survey flight of 6 hectares in 12 minutes or less from takeoff to landing.","WORKED EXAMPLE."
+MR-7.1,MR-7,mission,flight time,,"The aircraft shall complete a survey flight of 3 hectares in 12 minutes or less from takeoff to landing.","WORKED EXAMPLE."
 MR-7.2,MR-7,mission,flight time,,"The aircraft shall land from a survey flight with 30% or more of the battery's rated capacity remaining.","WORKED EXAMPLE. Reserve for a go-around and for cold weather."
 MR-8,,mission,weight,"Takeoff weight 2.0 kg or less","The aircraft shall have a takeoff weight of 2.0 kg or less with the payload pod and one battery installed.","WORKED EXAMPLE. Keeps hover throttle at 50% or less with the kit motors."
 MR-9,,mission,conditions,"Daylight, aircraft in sight at all times, wind 8 m/s (about 18 mph) or less, no rain or snow falling",,
