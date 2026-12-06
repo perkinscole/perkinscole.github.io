@@ -164,12 +164,12 @@ One way it could be better: the chart test is usually done on the bare camera, o
 ### Sources
 
 - [Raspberry Pi: Camera hardware specifications](https://www.raspberrypi.com/documentation/accessories/camera.html) (Camera Module 3: IMX708, 4608 x 2592, 1.4 micrometer pixels, 4.74 mm, F1.8, focus from about 10 cm to infinity)
-- [Raspberry Pi: Camera software and installation](https://www.raspberrypi.com/documentation/computers/camera_software.html) (ribbon cable steps, static warning, `rpicam-hello`)
+- [Raspberry Pi: Camera Module software and installation](https://www.raspberrypi.com/documentation/accessories/camera-software.html) (ribbon cable steps, static warning, `rpicam-hello`)
 - [Raspberry Pi: The Picamera2 Library manual](https://pip.raspberrypi.com/documents/RP-008156-DS)
 - [Picamera2 on GitHub](https://github.com/raspberrypi/picamera2) (install with `apt`, `capture_request`, `set_controls`)
 - [libcamera control definitions](https://github.com/raspberrypi/libcamera/blob/main/src/libcamera/control_ids_core.yaml) (`LensPosition` in dioptres, `ExposureTime` in microseconds, `AnalogueGain`, `AeEnable`, `AfMode`)
 - [Teledyne FLIR Lepton](https://www.flir.com/lepton) (160 x 120 thermal module)
-- [Burke and others, drone thermal surveys of forest wildlife, Biodiversity and Conservation](https://link.springer.com/article/10.1007/s10531-022-02483-w) (animals stand out at night and early morning, hard to detect by midday)
-- [ISO 12233, Photography: electronic still picture imaging, resolution and spatial frequency responses](https://www.iso.org/standard/88626.html)
+- [A drone thermal survey study of forest wildlife in the journal Biodiversity and Conservation](https://link.springer.com/article/10.1007/s10531-022-02483-w) (animals stood out at night and early morning when the canopy was cool, and were hard to detect by midday)
+- ISO 12233, Photography: electronic still picture imaging, resolution and spatial frequency responses (find the current edition at [iso.org](https://www.iso.org/))
 
 Items not checked against the maker's page, including the thermal prices, are listed in [TO-VERIFY.md](TO-VERIFY.md).

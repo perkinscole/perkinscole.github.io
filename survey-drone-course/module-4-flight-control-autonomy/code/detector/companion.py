@@ -90,9 +90,11 @@ class LoggerFrames:
     TODO(learner): teach your Module 2 logger to honor the request. In its
     main loop, when burst_request.json exists, take `count` photos at the
     current position with at least 0.5 s between them, then delete the file.
-    Done looks like: with the aircraft held still on the bench (props off) and
-    this program started with --test-burst, 5 new rows appear in photos.csv
-    within 15 seconds, all with the same position to within 2 m.
+    Done looks like: with the aircraft still on the bench (props off) and the
+    logger running, you create burst_request.json by hand containing
+    {"count": 5, "event_id": 0}, and 5 new rows appear in photos.csv within
+    15 seconds, all with the same position to within 2 m, and the request
+    file is gone.
     """
 
     def __init__(self, photo_dir: str):

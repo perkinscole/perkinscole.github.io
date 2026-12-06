@@ -52,7 +52,7 @@ What the pinouts say about this aircraft, which you confirm today:
 3. Plug T1 into TELEM2. Power the Pixhawk through the smoke stopper. Repeat the two readings from Lesson 1: T1-1 to T1-6, and T1-2 to T1-6.
 4. Move T1 to **TELEM3**. Read T1-1 to T1-6. W8 will take its 5 V from this pin.
 5. Unplug the battery.
-6. Open the Raspberry Pi GPIO documentation. With the Pi in your hand, find pin 1 (the corner pin nearest the edge of the board, on the row toward the board's center). Count to pins 4, 6, 8, 10, 12 and 14. They are the second to seventh pins of the outer row.
+6. Open the Raspberry Pi GPIO documentation. With the Pi in your hand, use the header diagram on that page to find pin 1 and pin 2. Count along pin 2's row to pins 4, 6, 8, 10, 12 and 14. These six neighbors are where P-PI sits. Put a paint dot on the board beside pin 4.
 7. Read the pad names on your BEC and your receiver with the magnifier. Write them down exactly as printed.
 
 **Stage 2. Draw W3 (10 min)**
