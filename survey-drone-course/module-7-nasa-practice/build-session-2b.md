@@ -114,7 +114,7 @@ Use [tutor/lesson-2.md](tutor/lesson-2.md) and explain the worst miss: why the t
 
 ## 4. Industry note (5 min)
 
-Spacecraft operations teams rehearse with injected faults before launch: a simulation team plants anomalies in a mission rehearsal and the flight team has to detect and respond in real time. Software teams do the same thing under the name fault injection, and NASA's Software Engineering Handbook lists it among software test methods. In each case the rule is the one you followed: the people being tested do not choose the fault.
+Flight operations teams commonly rehearse with injected faults before a mission: one group plants anomalies in a rehearsal and the flight team has to detect and respond in real time. Software teams do the same thing under the name fault injection. This is general practice described here from the author's knowledge, not from a document looked up for this lesson. In each case the rule is the one you followed: the people being tested do not choose the fault.
 
 Small operators almost never do this. The aircraft is the only one they have, and breaking it on purpose feels wrong.
 
@@ -130,7 +130,6 @@ Small operators almost never do this. The aircraft is the only one they have, an
 Opened only as search excerpts, see [TO-VERIFY.md](TO-VERIFY.md):
 
 - ArduPilot, Using Simulation Parameters to Control the Simulation: <https://ardupilot.org/dev/docs/SITL_simulation_parameters.html>
-- NASA Software Engineering Handbook: <https://swehb.nasa.gov/>
 
 Used directly:
 

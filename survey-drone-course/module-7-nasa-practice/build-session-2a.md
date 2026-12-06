@@ -90,7 +90,7 @@ Use [tutor/lesson-2.md](tutor/lesson-2.md) and explain the run that surprised yo
 
 ## 4. Industry note (5 min)
 
-Spacecraft teams test fault responses on a hardware testbed that runs the flight software against simulated sensors, and they script the fault cases so they can be re-run for every software release. The NASA Software Engineering Handbook treats this as part of software verification. ArduPilot's own developers do the same thing at smaller scale: the project runs an automated SITL test suite against proposed changes.
+Spacecraft teams commonly test fault responses on a testbed that runs the flight software against simulated sensors, and script the fault cases so they can be re-run for every software release. NASA's Software Engineering Handbook is the agency's public guidance on software testing. ArduPilot's own developers do the same thing at smaller scale: the project keeps an automated SITL test suite in its repository. Both statements are from the author's knowledge and are listed in TO-VERIFY.md.
 
 A small operator typically tests failsafes once, when the aircraft is new, by switching the transmitter off in the yard.
 
