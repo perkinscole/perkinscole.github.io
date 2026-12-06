@@ -26,11 +26,13 @@
   <polyline points="666,165 640,140 620,140" fill="none" stroke="#c62828" stroke-width="2" stroke-dasharray="5 4"/>
   <polyline points="666,185 640,210 620,210" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="5 4"/>
   <text x="690" y="222" font-size="14" text-anchor="middle" fill="#1a1a1a">volts: across</text>
-  <rect x="40" y="265" width="720" height="120" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
-  <text x="60" y="292" font-size="14" text-anchor="start" fill="#1a1a1a">V = I x R        I = V / R        R = V / I</text>
-  <text x="60" y="312" font-size="14" text-anchor="start" fill="#1a1a1a">Here: I = 5.0 V / 10 ohm = 0.5 A.   Power = V x I = 5.0 x 0.5 = 2.5 W (Lesson 2).</text>
-  <text x="60" y="332" font-size="14" text-anchor="start" fill="#1a1a1a">Voltage (volts, V): the push. Measured ACROSS two points, circuit running.</text>
-  <text x="60" y="352" font-size="14" text-anchor="start" fill="#1a1a1a">Current (amps, A): the flow. Measured THROUGH one point, meter in the loop.</text>
-  <text x="60" y="372" font-size="14" text-anchor="start" fill="#1a1a1a">Resistance (ohms): how hard the path is to push through. Measured with power OFF.</text>
+  <rect x="40" y="265" width="720" height="125" rx="4" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.5"/>
+  <text x="60" y="292" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">V = I x R</text>
+  <text x="220" y="292" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">I = V / R</text>
+  <text x="380" y="292" font-size="16" text-anchor="start" fill="#1a1a1a" font-weight="bold">R = V / I</text>
+  <text x="60" y="314" font-size="14" text-anchor="start" fill="#1a1a1a">Here: I = 5.0 V / 10 ohm = 0.5 A.   Power = V x I = 5.0 x 0.5 = 2.5 W (Lesson 2).</text>
+  <text x="60" y="334" font-size="14" text-anchor="start" fill="#1a1a1a">Voltage (volts, V): the push. Measured ACROSS two points, circuit running.</text>
+  <text x="60" y="354" font-size="14" text-anchor="start" fill="#1a1a1a">Current (amps, A): the flow. Measured THROUGH one point, meter in the loop.</text>
+  <text x="60" y="374" font-size="14" text-anchor="start" fill="#1a1a1a">Resistance (ohms): how hard the path is to push through. Measured with power OFF.</text>
   <text x="60" y="80" font-size="14" text-anchor="start" fill="#1a1a1a">One loop. The same current passes every point in it.</text>
 </svg>

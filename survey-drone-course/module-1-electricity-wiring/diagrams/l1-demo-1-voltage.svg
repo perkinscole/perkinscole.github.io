@@ -35,8 +35,7 @@
   <line x1="400" y1="170" x2="400" y2="230" stroke="#777777" stroke-width="3"/>
   <text x="410" y="205" font-size="14" text-anchor="start" fill="#1a1a1a">6 pin cable, 5 V</text>
   <rect x="690" y="100" width="70" height="60" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
-  <text x="725" y="92" font-size="14" text-anchor="middle" fill="#1a1a1a">open XT30</text>
-  <text x="725" y="176" font-size="14" text-anchor="middle" fill="#1a1a1a">socket</text>
+  <text x="780" y="78" font-size="14" text-anchor="end" fill="#1a1a1a">open XT30 socket</text>
   <line x1="650" y1="118" x2="690" y2="118" stroke="#c62828" stroke-width="4"/>
   <line x1="650" y1="142" x2="690" y2="142" stroke="#1a1a1a" stroke-width="4"/>
   <circle cx="712" cy="130" r="6" fill="#c62828" stroke="#c62828" stroke-width="2"/>
