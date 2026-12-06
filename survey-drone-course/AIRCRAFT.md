@@ -9,17 +9,17 @@ Exact part numbers, suppliers and prices are in [PARTS.md](PARTS.md).
 | Item | Choice | Notes |
 | --- | --- | --- |
 | Type | Quadcopter (four rotors), about 500 mm motor to motor | Far under the 55 lb limit for small uncrewed aircraft |
-| Frame | Holybro X500 V2 carbon fiber frame kit | Arms, plates, landing gear and power distribution board come in the kit |
-| Motors | Four 2216 size, 920 KV brushless motors | From the frame kit |
-| Speed controllers (ESCs) | Four 20 A ESCs | From the frame kit |
+| Frame | Holybro X500 V2 ARF kit (the version with motors, ESCs and propellers) | Arms, plates, landing gear and power distribution board come in the kit. The bare "frame kit" has no motors or ESCs |
+| Motors | Four 2216 size, 920 KV brushless motors | From the ARF kit |
+| Speed controllers (ESCs) | Four 20 A ESCs | From the ARF kit |
 | Propellers | 10 inch diameter, 4.5 inch pitch (written 1045) | Two clockwise, two counterclockwise |
 | Battery | 4S lithium polymer, 5000 mAh, XT60 connector | 14.8 V nominal, 16.8 V full. Two packs |
 | Autopilot | Holybro Pixhawk 6C with PM02 power module and M10 GPS | Runs ArduPilot Copter firmware |
 | Ground station | Mission Planner or QGroundControl on a laptop | Talks to the aircraft over the telemetry radio |
 | Telemetry radio | SiK radio pair, 915 MHz | Aircraft to laptop link |
-| Radio control | ExpressLRS transmitter and receiver | The pilot's hand controller. Always able to take over |
-| Remote ID | A broadcast Remote ID module wired to the autopilot | Required for registered aircraft outside an FAA-recognized identification area |
-| Companion computer | Raspberry Pi 4 Model B | Runs the payload logger and the onboard detector |
+| Radio control | ExpressLRS transmitter and receiver | The pilot's hand controller. Always able to take over. The receiver speaks CRSF, which needs a full serial port (TELEM3), not the RC input pins |
+| Remote ID | A stand-alone broadcast Remote ID module with its own GPS, battery and serial number | Required for registered aircraft outside an FAA-recognized identification area. It is not wired to the autopilot. Its serial number goes on the FAA registration |
+| Companion computer | Raspberry Pi 4 Model B, 2 GB | Runs the payload logger and the onboard detector |
 | Camera | Raspberry Pi Camera Module 3, pointing straight down | 4608 x 2592 pixels, 4.74 mm lens, 1.4 micrometer pixels |
 | Payload power | 5 V, 3 A regulator (BEC) fed from the battery through a fuse | The Pi does not share the autopilot's power supply |
 | Simulator | ArduPilot SITL (software in the loop) | Runs the real autopilot code on a laptop with a simulated aircraft |
@@ -32,25 +32,25 @@ Exact part numbers, suppliers and prices are in [PARTS.md](PARTS.md).
 
 ## Wire list
 
-Module 1 draws these and builds W2, W3 and W5. Later modules refer to them by ID.
+Module 1 draws these and builds W2, W3 and W8. Later modules refer to them by ID.
 
 | ID | From | To | Carries | Built by |
 | --- | --- | --- | --- | --- |
 | W1 | Battery (XT60) | PM02 power module, then power distribution board | Full battery current to the four ESCs | Kit |
-| W2 | Power distribution board spare pad | Inline fuse (3 A), then 5 V BEC, then Pi | Payload power | You |
+| W2 | Power distribution board output (pad or tap to be confirmed on the board in Module 1) | Inline fuse (3 A), then 5 V BEC, then Pi | Payload power | You |
 | W3 | Pixhawk TELEM2 (JST-GH 6 pin) | Pi GPIO header (TX, RX, ground only) | MAVLink serial data between autopilot and Pi | You |
 | W4 | Pi camera port | Camera Module 3 | Camera ribbon cable | Bought |
-| W5 | Pixhawk spare serial or CAN port | Remote ID module | Position and ID data | You |
+| W5 | Not used | Not used | ID retired. The Remote ID module is stand-alone and has no wire to the aircraft | None |
 | W6 | Pixhawk GPS1 port | M10 GPS on its mast | GPS, compass, safety switch | Kit |
 | W7 | Pixhawk TELEM1 | SiK telemetry radio | MAVLink to the laptop | Kit |
-| W8 | Pixhawk RC input | ExpressLRS receiver | Pilot commands | You (short cable) |
+| W8 | Pixhawk TELEM3 (JST-GH 6 pin): 5 V, TX, RX, ground | ExpressLRS receiver | Pilot commands and radio link data (CRSF protocol) | You (short cable) |
 | W9 | Pixhawk main outputs 1 to 4 | ESC signal leads | Motor commands | Kit |
 
 W3 never carries power. The Pi's 5 V pin and the Pixhawk's 5 V pin are not connected to each other.
 
 ## Learner-built parts
 
-- **Harness**: W2, W3, W5 and W8, with labels at both ends, from your own schematic.
+- **Harness**: W2, W3 and W8, with labels at both ends, from your own schematic.
 - **Payload pod**: holds the Pi, camera and BEC under the frame. Made twice in Module 3, once 3D printed and once as a fiberglass layup, then compared.
 - **Thrust stand**: a 5 kg bar load cell with an HX711 amplifier read by a Raspberry Pi Pico, plus an inline watt meter for volts and amps. Built in Module 3.
 - **Test coupons**: small sample parts loaded to failure in Module 3 and again in the Module 5 improvement study.
