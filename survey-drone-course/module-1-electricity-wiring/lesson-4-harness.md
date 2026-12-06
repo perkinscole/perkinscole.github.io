@@ -10,7 +10,7 @@
 - Crimp tool, strippers, side cutters, soldering iron, solder, flux, heat shrink, labels, cable ties, glasses
 - 0.1 inch housings (one 1 x 6, three 1 x 1) and female contacts. JST-GH pre-crimped leads and two 6 position housings
 - 22 AWG and 28 AWG wire. The BEC assembly from Build Session A. ExpressLRS receiver. Raspberry Pi
-- Multimeter, T1, R-LOAD, jumper wires, 2 positions of terminal strip for T2
+- Multimeter, T1, R-LOAD, R-TEST (10 kilohm), jumper wires, 2 positions of terminal strip for T2
 - Pliers or a small vise, a carrier bag, two 1 liter bottles, water, a kitchen scale or measuring jug
 - 4S pack, cell checker, smoke stopper, PM02, PDB, Pixhawk
 
@@ -104,7 +104,7 @@ Battery unplugged. Both cables unplugged from everything. To reach a 0.1 inch co
 
 1. Make T2: two 15 cm 28 AWG wires, a 0.1 inch contact in a 1 x 1 housing on one end of each, the other ends in a 2 position terminal strip.
 2. **Step A.** Two jumper wires from P-PI positions 1 and 2 to R-LOAD. Battery through the smoke stopper. Measure across R-LOAD. Check red is plus. Unplug.
-3. With W3-P1 in TELEM2 and the Pixhawk powered, measure P-PI position 4 to position 6, then position 3 to position 6. Compare with your Lesson 3 prediction. Unplug.
+3. With W3-P1 in TELEM2 and the Pixhawk powered, measure P-PI position 4 to position 6, then position 3 to position 6. Compare with your Lesson 3 prediction. Now hold R-TEST, the 10 kilohm resistor, between position 4 and position 6 and read again. Do the same on position 3. A pin the Pixhawk drives stays near 3.3 V, because 3.3 V across 10 kilohm is only 0.33 mA. A pin that is only pulled up sags. Write all four readings. Unplug. Never put R-LOAD on a signal pin: 10 ohm would ask a data pin for a third of an amp.
 4. **Step B.** Battery unplugged. Fit P-PI on Pi pins 4 to 14, position 1 on pin 4 at your paint dot. Look from the side: no pin exposed at either end except pin 2. Push the T2 contacts onto Pi pin 2 and pin 9.
 5. Battery through the smoke stopper. The Pi boots. Measure at T2. This is the header voltage.
 6. Load the Pi. If it has an operating system, run four busy loops for one minute:
@@ -134,7 +134,7 @@ If the Pi has no operating system yet, record the idle reading, and write a carr
 
 - Two samples of each gauge held the hold test. Failure mass and failure place are written for each.
 - Every row of the check sheet for the cables built today is ticked, with the lead reading at the top.
-- P-PI position 4 rests at **3.2 to 3.4 V** against position 6 with W3 on the powered Pixhawk.
+- P-PI position 4 rests at **3.2 to 3.4 V** against position 6 with W3 on the powered Pixhawk, and stays above **3.0 V** with R-TEST across it.
 - With the Pi loaded, T2 reads **4.75 V or more**, and BEC output minus T2 is **0.15 V or less**.
 - `vcgencmd get_throttled` returns `throttled=0x0`, if the Pi has an operating system.
 - Each cable has a label at both ends that matches the drawing.

@@ -7,7 +7,7 @@
 **You need**
 
 - The finished harness: W2, W3, W8 and P-PI. Your schematic, wire list and Lesson 1 and Build Session A tables
-- 4S pack, cell checker, smoke stopper, PM02, PDB, Pixhawk, multimeter, T1, T2, R-LOAD
+- 4S pack, cell checker, smoke stopper, PM02, PDB, Pixhawk, multimeter, T1, T2, R-LOAD, R-TEST
 - Two 3 A fuses, side cutters, opaque tape, a cup
 - 2 m of 28 AWG wire, three male to male jumper wires, soldering iron, heat shrink
 - 10 cm of black heat shrink or tape to sleeve two wires
@@ -84,7 +84,7 @@ Set up `m1-b-fault-hunt.md` with a measurement log and this verdict table:
 You choose the order and the method. Your baseline numbers tell you what "right" looks like:
 
 - Build Session A: N6 and N7, with and without R-LOAD.
-- Lesson 4: the voltage across R-LOAD in Step A, and which P-PI position rests at 3.3 V.
+- Lesson 4: the voltage across R-LOAD in Step A, and the four readings at P-PI positions 3 and 4, with and without R-TEST.
 - Lesson 2: what 2 m of 28 AWG does at 0.5 A.
 
 Think before each power-up: what are the two possible readings, and what would each one tell you?
@@ -94,7 +94,7 @@ Some facts you may use:
 - A good fuse and an open fuse both look the same to a voltmeter on the side nearer the battery.
 - A continuity beep passes anything under a few tens of ohms on most meters.
 - For Draw 4, an unplugged cable hides a backed-out pin. The fault only shows through the mated connector.
-- Swapped serial wires and a backed-out transmit pin give different readings at P-PI positions 3 and 4. Work out what each case reads before you measure.
+- A pin-to-pin continuity check finds a swap directly. With W3-P1 mated to the powered Pixhawk, R-TEST at P-PI tells a driven pin from a pulled-up or floating one, as in Lesson 4. Work out what a swap and a backed-out transmit pin would each read before you measure.
 
 **Step 4. Reveal (5 min)**
 
@@ -106,7 +106,7 @@ Only now: unwrap the fuse left in the cup and the one in F1, peel the sleeves, u
 2. Remove the link, the sleeves and the tape. Uncover the labels.
 3. Battery unplugged. Run the **whole** check sheet again on W2, W3 and W8, on a fresh copy. Save it as the module's final sheet.
 4. Power up through the smoke stopper with R-LOAD on P-PI positions 1 and 2. Voltage across R-LOAD matches Lesson 4 Step A within 0.05 V.
-5. W3-P1 in TELEM2: P-PI position 4 rests at 3.2 to 3.4 V against position 6.
+5. W3-P1 in TELEM2: P-PI position 4 rests at 3.2 to 3.4 V against position 6, and stays above 3.0 V with R-TEST across it.
 6. Unplug. Checker on the pack. Storage charge if it will sit more than two days.
 
 **Definition of done**

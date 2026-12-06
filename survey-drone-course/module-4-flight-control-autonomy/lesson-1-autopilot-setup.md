@@ -46,8 +46,6 @@ Calibration is how you make box 1 honest:
 
 **Pre-arm checks** are the autopilot's own inspection. Arming means allowing the motors to run. Before it arms, ArduPilot checks sensors, calibration, radio, battery and position, and prints a message for each failure. Treat each message as a finding to fix. Do not switch the checks off.
 
-ArduPilot is open source. Every parameter is documented and every decision it makes is in a log you can read. That is why this course uses it.
-
 ## 3. Bench demo (20 min)
 
 ### Stage 1: firmware and frame, on USB power only

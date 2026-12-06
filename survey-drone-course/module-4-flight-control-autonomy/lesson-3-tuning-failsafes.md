@@ -46,8 +46,6 @@ You will not change gains in this module. You will set up hover learning and rea
 
 RTL climbs to a set **return height** before flying home. Over the wetland that height is 60 m, the survey height, so a failsafe never brings the aircraft below the 50 m floor in MR-3 until it is over the landing point.
 
-Each failsafe has options for what happens during a mission. The default in this course is that every failsafe interrupts the mission.
-
 A failsafe you have not triggered is a guess. Trigger each one in SITL, then the radio one on the real aircraft with props off.
 
 ## 3. Bench demo (20 min)

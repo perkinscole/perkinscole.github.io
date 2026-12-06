@@ -48,6 +48,7 @@ Tutor prompts for the four lessons are in [tutor/](tutor/). Photos to take are i
 | T1 | Test lead: a JST-GH 6 position plug broken out to six screw terminals. Test equipment, never flown |
 | T2 | Test lead: two single 0.1 inch contacts on 15 cm wires, for reading the Pi header without probing bare pins |
 | R-LOAD | A 10 ohm, 10 W resistor on a 2 position terminal strip. The test load |
+| R-TEST | A 10 kilohm resistor, used to tell a pin that drives 3.3 V from one that is only held there weakly |
 
 ## Tools and parts
 
@@ -70,6 +71,7 @@ From [PARTS.md](../PARTS.md):
 | Wire, 22 AWG stranded, red and black, 1 m each | W2 load leg |
 | Small cable ties or lacing cord | Strain relief |
 | Two 1 liter bottles and a carrier bag | Pull test weights |
+| Resistor, 10 kilohm, any wattage | Telling a driven signal pin from a pulled-up one (Lesson 4, Build Session B) |
 
 The 22 AWG wire is the thickest that common 0.1 inch contacts accept. Confirm the range on your contact's datasheet. If you skip it, 28 AWG is allowed for the W2 load leg only if the Lesson 4 voltage measurement passes.
 

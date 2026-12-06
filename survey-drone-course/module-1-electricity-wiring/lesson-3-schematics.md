@@ -106,7 +106,9 @@ If time runs out, steps 3, 6 and 7 come first. Steps 1 and 2 can be finished bef
 
 ## 5. Predict and explain (10 min)
 
-Before you run the Stage 1 readings, write on paper: **when W3 is built and plugged into the powered Pixhawk only, which position of P-PI will rest at about 3.3 V against position 6, and which Pi pin does that position sit on?** You measure this in Lesson 4. A sound answer names one position and one pin and gives the reason.
+Before you run the Stage 1 readings, write on paper: **when W3 is built and plugged into the powered Pixhawk only, what will P-PI position 4 read against position 6, which Pi pin does position 4 sit on, and what did T1-3 read today?** You measure this in Lesson 4. A sound answer gives about 3.3 V on position 4, names Pi pin 10 and gives the reason: the Pixhawk's transmit pin rests high, and it must land on the Pi's receive pin.
+
+Your T1-3 reading may also be near 3.3 V. Many boards hold an idle input high through a large internal resistor, called a pull-up. A meter alone cannot tell a driven pin from a pulled-up one. Lesson 4 shows a way that can.
 
 Paste [tutor/lesson-3.md](tutor/lesson-3.md) into an AI assistant with your PDF and wire list. Trace W2 aloud from battery plus to battery minus.
 

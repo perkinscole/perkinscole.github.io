@@ -87,6 +87,6 @@ One line in [BUILD_LOG.md](../BUILD_LOG.md): the failure run that behaved least 
 
 - [ArduPilot: Using simulation parameters to control the simulation](https://ardupilot.org/dev/docs/SITL_simulation_parameters.html)
 - [ArduPilot: Using SITL](https://ardupilot.org/dev/docs/using-sitl-for-ardupilot-testing.html)
-- [FAA Advisory Circular 90-89, Amateur-Built Aircraft and Ultralight Flight Testing Handbook](https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1041337)
+- [FAA Advisory Circular 90-89, Amateur-Built Aircraft and Ultralight Flight Testing Handbook](https://www.faa.gov/regulations_policies/advisory_circulars)
 
 See [TO-VERIFY.md](TO-VERIFY.md) for what could not be checked at the source.

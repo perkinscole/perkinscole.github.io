@@ -119,7 +119,7 @@ Rows 1 to 6 and 9 you measured in the demo. Predicting them now, after the fact,
 6. Replace the meter with a second jumper wire, T1-1 to R-LOAD. Power up. Measure volts across R-LOAD. Unplug.
 7. The resistor is warm. Lesson 2 explains why.
 
-This loads the Pixhawk's port with 0.5 A. Holybro lists a 1.5 A limit shared by the ports other than TELEM1, so the test is inside it. Do not leave it running.
+This loads the Pixhawk's port with 0.5 A. The PX4 page for this board lists a 1.5 A limit shared by the ports other than TELEM1, so the test is inside it. Do not leave it running.
 
 **Row 10: the Pi**
 

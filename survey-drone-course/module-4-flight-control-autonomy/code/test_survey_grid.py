@@ -86,7 +86,7 @@ def test_wpl_text_format():
     assert lines[0] == "QGC WPL 110"
     for row in lines[1:]:
         assert len(row.split("\t")) == 12
-    assert "—" not in text and "–" not in text
+    assert chr(0x2014) not in text and chr(0x2013) not in text
 
 
 def test_pymavlink_reads_the_file():
