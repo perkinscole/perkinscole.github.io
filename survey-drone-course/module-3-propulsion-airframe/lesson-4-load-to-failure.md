@@ -74,7 +74,7 @@ Cut the coupons, then break one printed-flat coupon from start to finish.
 
 Compare the two ways of making the pod, decide, and fit the winner.
 
-1. **Break the rest (20 min).** Test F2, then U1 and U2, then G1 and G2, by the same steps. To save time, start each one at half the load its kind is expected to hold, then go on in 250 mL steps. Predict each kind before its first coupon. Keep F3, F4, U3, U4 and G3 as spares for a bad test, or break them if time allows. Save one cracked but unbroken printed piece if you get one: Build Session B can use it.
+1. **Break the rest (20 min).** Test F2, then U1 and U2, then G1 and G2, by the same steps. To save time, start each one at half the load its kind is expected to hold, then go on in 250 mL steps. Predict each kind before its first coupon. Keep F3, F4, U3, U4 and G3 as spares for a bad test, or break them if time allows. Last, squeeze the spare fifth cap in a vise or pliers until a crack opens along a layer line, and stop there. Mark it with a dot of marker underneath and keep it: Build Session B uses it.
 2. **Work out the table (5 min).** For each kind: average failure load, average weight, strength per gram, and the usual failure mode. Work out stress for one coupon of each kind with the formula, to compare materials on equal terms.
 
    | Kind | Avg failure load (g) | Avg weight (g) | Strength per gram | Stress (MPa) | Failure mode |

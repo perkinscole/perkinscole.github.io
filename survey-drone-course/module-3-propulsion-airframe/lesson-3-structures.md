@@ -78,7 +78,7 @@ Design the payload pod for the beaver survey and start it printing. The pod hang
 3. **Edit the design (6 min).** Open [`cad/payload_pod.scad`](cad/payload_pod.scad) in OpenSCAD. Change every value marked MEASURE. Press F5 to preview. Read the console: it prints the outside size and the clamp screw length. Check the pod fits the free rail length and leaves at least 40 mm between its floor and the bench.
 4. **Print the drill template (5 min to start).** Set `part = "drill_template"`, render (F6), export the STL, slice and print. It is 1.2 mm thick and takes minutes. Lay the Pi, camera and BEC on it. Every hole lines up, or you fix the numbers and print it again. Keep the template: it is also the cutting and drilling pattern for the fiberglass plate.
 5. **Decide the print orientation (3 min).** The tray prints open side up, floor on the bed, with no supports: the clamp beams are sloped underneath for this. The four caps print flat side down. For each, say which way the layers run and which way the load pulls. The clamp screws squeeze the caps across their layers, which is the strong way.
-6. **Start the print (4 min).** Export `tray`, four of `cap`, and the test coupons for Lesson 4: four of `coupon` lying flat and four standing on end, with a brim so they do not fall over. Use the same filament and settings for everything, and print the coupons solid (100% infill). Write the material, layer height, wall count, infill and nozzle temperature in the build record.
+6. **Start the print (4 min).** Export `tray`, five of `cap` (four to use and one spare that Lesson 4 cracks on purpose), and the test coupons for Lesson 4: four of `coupon` lying flat and four standing on end, with a brim so they do not fall over. Use the same filament and settings for everything, and print the coupons solid (100% infill). Write the material, layer height, wall count, infill and nozzle temperature in the build record.
 7. **Fastener practice on a real joint (5 min).** While the printer runs: take two M3 screws and locknuts. Measure a screw's length under the head. Add up what it must pass through at a pod clamp: cap, gap, beam. Confirm that at least two full threads show past the nylon ring when tight. Fit one on a scrap, tighten until snug, and mark it with a paint stripe. Now find one metal-to-metal joint on the airframe with no locknut (the landing gear screws are a likely place), remove one screw, add a small drop of thread locker and refit it. Mark it. Add both to the build record.
 
 **Definition of done**
@@ -86,7 +86,7 @@ Design the payload pod for the beaver survey and start it printing. The pod hang
 - The fiberglass plate is under its weight with resin weights, mix time and cure time written down, and no dry white patches visible at the edges.
 - Rail spacing, rail diameter and all payload dimensions are measured, written in the build record, and typed into `payload_pod.scad`.
 - The printed drill template matches the Pi, camera and BEC: all mounting holes line up within 0.5 mm.
-- The tray, four caps and eight printed coupons are printing or queued, with print settings recorded.
+- The tray, five caps and eight printed coupons are printing or queued, with print settings recorded.
 - Target weight for the printed pod with its screws: 60 g or less, the line in your weight budget. Write the slicer's weight estimate next to it.
 
 ## 5. Predict and explain (10 min)
