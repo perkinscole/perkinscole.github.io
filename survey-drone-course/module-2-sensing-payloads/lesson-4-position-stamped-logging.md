@@ -113,7 +113,7 @@ On paper, in `build-record/camera-sheet.md` under your Lesson 2 lines:
 | 10 | How far the aircraft flies between two position messages at 5 m/s and 10 messages a second |
 | 11 | The trigger distance to set, so that the worst case spacing still gives 75% |
 | 12 | Seconds between photos at 5 m/s. Is it longer than the capture time you measured in Build Session A? |
-| 13 | Photos in one 300 m survey line, and in a 6 hectare flight with lines 28 m apart (about 2,100 m of line) |
+| 13 | Photos in one 300 m survey line, and in a 3 hectare flight with lines 28 m apart (about 1,050 m of line) |
 
 Then finish `trigger_distance_m()` in `payload_logger/config.py`, with the arithmetic in a comment. Test it on the laptop or the Pi:
 

@@ -297,3 +297,23 @@ Search results used for prices and facts, 2026-12-06. Pages were not opened.
 - [Pilot Institute, drone license cost](https://pilotinstitute.com/drone-license-cost/)
 - [FAA AIP, UAS pilot testing and certification](https://www.faa.gov/air_traffic/publications/atpubs/aip_html/chap11_section_5.html)
 - [Tom's Hardware, Raspberry Pi price rises 2026](https://www.tomshardware.com/raspberry-pi/component-shortages-drive-raspberry-pi-prices-up-by-up-to-23-percent-escalating-lpddr4-lpddr5-costs-trigger-the-third-price-hike-of-the-year)
+
+## Items the modules call for that are not priced above
+
+The modules were written after this list. They use these items, which are not in the tables or the total. All prices are estimates from memory.
+
+| Item | Used in | Estimate |
+| --- | --- | --- |
+| 10 ohm 10 W resistor, 10 kilohm resistor, screw terminal strip, 22 AWG hookup wire, cable ties, jumper wires | Module 1 | $15 |
+| Handheld wind meter (anemometer) | Modules 4 to 6 flight check (wind limit in MR-9) | $20 to $40 |
+| Small insulated cooler and a thermometer for keeping batteries warm in the field | Module 6 | $20 |
+| Binoculars for the wildlife observer | Module 6 | Own or borrow |
+| Four marker cones for the takeoff area | Modules 4 to 6 | $10 |
+| First aid kit | All field sessions | $15 |
+
+Two notes from the modules:
+
+- The Engineer PA-09 crimp tool is not a ratcheting tool. Module 5's improvement study option (a) compares a ratcheting tool against it, which needs a second tool if you choose that option.
+- No manufacturer torque value was found for the frame fasteners. Module 5 Lesson 2 measures a reference torque with the load cell, so the torque driver is optional.
+
+These additions put the list further over the $1,800 ceiling unless you already own some of them.

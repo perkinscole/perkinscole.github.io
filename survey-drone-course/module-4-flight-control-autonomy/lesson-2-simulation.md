@@ -89,7 +89,7 @@ Before you type `mode rtl`, write down what you expect the height to do on the w
 
 ![Grid math](diagrams/l2-grid-math.svg)
 
-On paper, for a 6 hectare rectangle 300 m long and 200 m wide at 60 m:
+On paper, for a 6 hectare rectangle 300 m long and 200 m wide at 60 m (twice the 3 hectares MR-4 allows in one flight, to show why the limit is there):
 
 1. Line spacing: 81 x (1 - 0.65) = ?
 2. Number of gaps across 200 m, rounded up, and so the number of lines.
@@ -127,7 +127,7 @@ Fly the survey in simulation with the payload attached.
 
    The script uploads the mission, arms in Guided, switches to Auto and starts. Watch the map. Write down the flight time it prints.
 
-2. **Compare with MR-7.** MR-7 allows 12 minutes. The flight lines alone are 2,700 m, which is 9 minutes at 5 m/s before any climb, transit, turn or landing. Your SITL time will be over the limit. This is a real finding: MR-4, MR-5, MR-7 and the 5 m/s survey speed do not all fit in one flight. You do not get to relax a requirement on your own. Record the finding in `build-record/mission/` and choose the conservative option for now: **two flights of 3 hectares each**. The speed option (faster flight, shorter photo interval) needs Module 2's measured camera cycle time and Module 3's measured endurance, and goes to the Module 5 requirements review.
+2. **Compare with MR-7.** MR-7 allows 12 minutes. The flight lines alone are 2,700 m, which is 9 minutes at 5 m/s before any climb, transit, turn or landing. Your SITL time will be over the limit. This is why MR-4 is set at 3 hectares per flight: a 6 hectare box, MR-5, MR-7 and the 5 m/s survey speed do not all fit in one flight. You do not get to relax a requirement on your own. Record the 6 hectare time in `build-record/mission/` as the evidence, and plan a 6 hectare site as **two flights of 3 hectares each**. The speed option (faster flight, shorter photo interval) needs Module 2's measured camera cycle time and Module 3's measured endurance, and goes to the Module 5 requirements review.
 
 3. **Fly the 3 hectare mission** (`missions/sitl_survey_3ha.waypoints`) and record its time.
 

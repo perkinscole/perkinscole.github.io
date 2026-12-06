@@ -79,7 +79,7 @@ The three build questions are marked. Each needs a number today, even if it is a
 | MR-1 **What to detect** | Beaver lodges and dams 2 m across or larger | 1, 2, 3 |  |  |  |
 | MR-2 | Ground sample distance of 3 cm or smaller | 3, 13 |  |  |  |
 | MR-3 | 60 m survey height, never below 50 m, never above 120 m | 6 |  |  |  |
-| MR-4 **Over what area** | Up to 6 hectares per flight. Site area: ______ hectares, so ______ flights | Site choice, 8 |  |  |  |
+| MR-4 **Over what area** | Up to 3 hectares per flight. Site area: ______ hectares, so ______ flights | Site choice, 8 |  |  |  |
 | MR-5 | 75% overlap along the line, 65% between lines | 13 |  |  |  |
 | MR-6 | Position error 5 m or smaller | 14 |  |  |  |
 | MR-7 **For how long** | 12 minutes or less per flight, landing with 30% battery or more. Survey window: months ______ to ______ | 4, 5, 8 |  |  |  |
@@ -94,7 +94,7 @@ Rules for filling it in:
 - A wildlife limit from the biologist replaces the placeholder even if it makes the survey harder. Design rule 5: limits are never traded for better data.
 - The 120 m ceiling in MR-3 is the FAA limit of 400 feet above ground level in [14 CFR 107.51](https://www.ecfr.gov/current/title-14/section-107.51). A biologist can raise your floor. Nobody can raise that ceiling without an FAA waiver.
 - If the biologist's floor is higher than 60 m, MR-2 gets harder. Work out the new ground sample distance with the formula in [AIRCRAFT.md](../AIRCRAFT.md) (height x 1.4 micrometers / 4.74 mm) before you agree to an output.
-- To size MR-4, measure the candidate site on a map. One hectare is 100 m x 100 m. Write the area and the number of flights at 6 hectares each.
+- To size MR-4, measure the candidate site on a map. One hectare is 100 m x 100 m. Write the area and the number of flights at 3 hectares each.
 
 **Done for the session** when all 12 rows have an entry in "My draft" and the three marked rows each have a number.
 

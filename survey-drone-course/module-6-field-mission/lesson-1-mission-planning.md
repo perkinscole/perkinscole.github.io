@@ -101,7 +101,7 @@ Now the real site.
 
 1. **Mark what must be avoided (5 min).** On the site map, mark every lodge already known to your contact. Draw a 100 m circle around each (MR-10). Mark roads, paths, houses and parking. Flight lines must not pass over places where people will be (SAFETY.md flight check line 6).
 2. **Place the takeoff point (3 min).** Outside every 100 m circle, on ground you have permission to stand on, with a clear view of the whole box. If no such point exists, the site does not work with MR-10 as written. Take that to the biologist. Do not move the circle yourself.
-3. **Generate and simulate (12 min).** Repeat the bench demo with the real site's five numbers and its coordinates in `-l`. Save `site.waypoints` and `site_sim.csv` into `build-record/mission/`. If the box is larger than 6 hectares (MR-4), split it into two missions with two batteries.
+3. **Generate and simulate (12 min).** Repeat the bench demo with the real site's five numbers and its coordinates in `-l`. Save `site.waypoints` and `site_sim.csv` into `build-record/mission/`. If the box is larger than 3 hectares (MR-4), split it into two missions with two batteries.
 4. **Read three numbers off the SITL run (3 min).** Total flight time from `fly_mission`, number of lines, lowest overlap from `check_coverage.py`. Write them on the go or no-go sheet as "expected".
 5. **Set the script limits (2 min).** In `code/check_coverage.py` the block marked `TODO(learner)` holds the gap threshold, height tolerance and camera orientation. Set them to match your protocol and pod drawing.
 6. **Permissions (5 min).** Work down the list below and write the status of each on the go or no-go sheet.

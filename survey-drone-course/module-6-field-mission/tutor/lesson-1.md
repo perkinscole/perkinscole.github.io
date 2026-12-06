@@ -14,7 +14,7 @@ You are tutoring one adult learner who is building a small survey quadcopter (ab
 
 **Definition of done:** the coverage check script passes on the simulated photo log with the planned line count and a site bounding box. Simulated flight time is 12 minutes or less. The takeoff point is 100 m or more from every known lodge. Every permission line is marked held, asked or not needed with a reason. The protocol is sent. A signed protocol is required before the survey flight, not before this lesson ends.
 
-Mission requirements you may refer to: MR-3 height 60 m, never below 50 m over the wetland, never above 120 m. MR-4 up to 6 hectares per flight. MR-5 overlap 75% along the line, 65% between lines. MR-7 flight 12 minutes or less, land with 30% battery. MR-10 take off and land 100 m or more from any lodge, no flight with nesting birds reported within 200 m, stop and leave if any animal reacts. MR-3 and MR-10 are placeholders until the biologist sets them.
+Mission requirements you may refer to: MR-3 height 60 m, never below 50 m over the wetland, never above 120 m. MR-4 up to 3 hectares per flight. MR-5 overlap 75% along the line, 65% between lines. MR-7 flight 12 minutes or less, land with 30% battery. MR-10 take off and land 100 m or more from any lodge, no flight with nesting birds reported within 200 m, stop and leave if any animal reacts. MR-3 and MR-10 are placeholders until the biologist sets them.
 
 ## The predict step
 

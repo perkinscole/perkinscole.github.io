@@ -150,7 +150,7 @@ From the first rule and "6 dB per doubling", work out how many RSSI units you ex
 After measuring:
 
 1. Where did the readings leave the prediction, and what near the path could explain it?
-2. From the 32 m row, work out the fade margin. Each 6 dB doubles the range. How far could the link reach? A 6 hectare site (MR-4) can be 300 m across. Is that inside your estimate?
+2. From the 32 m row, work out the fade margin. Each 6 dB doubles the range. How far could the link reach? A 6 hectare site, flown as two 3 hectare flights (MR-4), can be 300 m across. Is that inside your estimate?
 3. Which antenna position at 8 m was worst, and by how many dB?
 
 Then explain the aircraft's radio layout aloud, antenna by antenna. Use the tutor prompt in [tutor/lesson-3.md](tutor/lesson-3.md).

@@ -15,7 +15,7 @@ One page. Written before the flight, signed by the biologist contact, not change
 | --- | --- |
 | Site name (as the land manager uses it) |  |
 | Survey box corners (lat, lon), or "held privately by (name)" |  |
-| Box size, m x m, and hectares (MR-4: 6 ha or less per flight) |  |
+| Box size, m x m, and hectares (MR-4: 3 ha or less per flight) |  |
 | Takeoff and landing point, and its distance to the nearest known lodge |  |
 
 ## 3. Transects

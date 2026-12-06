@@ -61,7 +61,7 @@ With the certificate, a registered and marked aircraft, and Remote ID broadcasti
 ## What it does not allow
 
 - **It is not permission to use the land.** The landowner, the land manager and wildlife rules decide where you may take off, land and approach animals. See [mission-brief.md](../module-0-setup/mission-brief.md).
-- **No flight beyond what you can see with your own eyes** ([14 CFR 107.31](https://www.ecfr.gov/current/title-14/section-107.31)). A 6 hectare survey block must be laid out so the aircraft stays in sight from where you stand. Flying on a screen or through binoculars does not count.
+- **No flight beyond what you can see with your own eyes** ([14 CFR 107.31](https://www.ecfr.gov/current/title-14/section-107.31)). A survey block must be laid out so the aircraft stays in sight from where you stand. Flying on a screen or through binoculars does not count.
 - **No flight above 400 ft (about 120 m) above ground level** away from a structure. MR-3 already holds the survey at 60 m.
 - **No flight over people who are not part of the operation.** This aircraft is home-built, weighs up to 2.0 kg, and has no FAA-accepted declaration for flight over people, so the categories in Part 107 Subpart D that permit it do not apply. Plan the survey so nobody is under the flight path ([14 CFR 107.39](https://www.ecfr.gov/current/title-14/section-107.39)).
 - **No controlled airspace without authorization, and no flight in a restricted or prohibited area or an active temporary flight restriction.**
