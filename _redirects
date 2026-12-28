@@ -1,0 +1,14 @@
+# Old pages, now sections of the single page (Netlify)
+/portfolio.html           /#projects    301
+/work-apps.html           /#projects    301
+/work-student.html        /#projects    301
+/work-special.html        /#projects    301
+/bass-lake.html           /#projects    301
+/games.html               /#projects    301
+/guess-the-teacher.html   /#projects    301
+/work-curriculum.html     /#curriculum  301
+/work-clubs.html          /#experience  301
+/classroom-redesign.html  /#curriculum  301
+/about.html               /             301
+/cv.html                  /#experience  301
+/contact.html             /#contact     301
