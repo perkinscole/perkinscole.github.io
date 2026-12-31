@@ -13,12 +13,13 @@ A single-page static personal website for Cole Perkins, a middle school CS teach
 ```
 index.html              the whole site: intro, Curriculum, Projects, Experience, Contact
 style.css               stylesheet
-_redirects              Netlify redirects from the old pages to sections of index.html
+_redirects              redirects from the old pages to sections of index.html, used if the host is Netlify
+404.html                the same redirects for hosts that ignore _redirects, such as GitHub Pages
 Cole_Perkins_Resume.pdf linked from the intro and Experience
 images/web-*.jpg        the four images the page uses (resized, no location data)
 images/                 other media from earlier versions, not used on the page
 ```
-The site is live at coleperkins.dev (Netlify, deploys from this repo's main branch).
+The site is live at coleperkins.dev and deploys from the main branch. GitHub Pages deploys this repo too. Which of the two hosts serves the domain (Netlify or GitHub Pages) is unconfirmed.
 
 ## Placeholders
 Ascend the Ladder and City State are listed under Curriculum projects with "Details coming soon." Their files are in Cole's work account. Do not guess what they are. Search index.html for PLACEHOLDER.

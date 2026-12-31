@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Cole Perkins</title>
+  <!-- Sends old page addresses to their section on hosts that ignore _redirects, such as GitHub Pages. -->
+  <script>
+    var sections = {
+      'portfolio': 'projects', 'work-apps': 'projects', 'work-student': 'projects', 'work-special': 'projects',
+      'bass-lake': 'projects', 'games': 'projects', 'guess-the-teacher': 'projects',
+      'work-curriculum': 'curriculum', 'classroom-redesign': 'curriculum',
+      'work-clubs': 'experience', 'cv': 'experience', 'contact': 'contact', 'about': 'main'
+    };
+    var page = location.pathname.replace(/^\/|(\.html)?\/?$/g, '');
+    if (Object.prototype.hasOwnProperty.call(sections, page)) location.replace('/#' + sections[page]);
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="missing">
+    <h1>Page not found</h1>
+    <p class="links"><a href="/">Go to Cole Perkins's home page</a></p>
+  </main>
+</body>
+</html>
